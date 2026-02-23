@@ -1,0 +1,11 @@
+name: "Question / Other"
+description: "Ask a question or share feedback that doesn’t fit the other templates."
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to ask or share?
+      description: "Describe your question, idea, or feedback."
+    validations:
+      required: true
