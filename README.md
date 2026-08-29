@@ -16,10 +16,10 @@ DIY Swing Analysis is a local-first golf swing analyzer:
 
 You can find:
 
-- **Website / landing page:**  
-  `https://tristanheilman.github.io/diy-swing-analysis/`
-- **Releases / downloads:**  
-  See the Releases page on the main project (linked from the website).
+- **Website and downloads:** <https://swing.tristanheilman.com/>
+
+The app is macOS only — macOS 26 or later, Apple silicon. It is signed,
+notarised, and updates itself.
 
 ---
 
